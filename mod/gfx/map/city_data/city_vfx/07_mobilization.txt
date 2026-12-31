@@ -1,0 +1,5 @@
+﻿mobilization = {
+	visible = { always = no }
+	
+	entity = "vfx_mobilization_entity"
+}

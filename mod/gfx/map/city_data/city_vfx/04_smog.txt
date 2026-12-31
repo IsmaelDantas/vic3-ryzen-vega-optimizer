@@ -1,0 +1,17 @@
+﻿smog_stage_3 = {
+	visible = { always = no }
+	
+	entity = "pollution_stage_3"
+}
+
+smog_stage_2 = {
+	visible = { always = no }
+	
+	entity = "pollution_stage_2"
+}
+
+smog_stage_1 = {
+	visible = { always = no }
+	
+	entity = "pollution_stage_1"
+}

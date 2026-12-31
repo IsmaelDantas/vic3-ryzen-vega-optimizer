@@ -1,0 +1,62 @@
+﻿NGraphics = {
+	SEASONS_STRENGTH = 0.0 # Vanilla: 1.0 (disables seasonal shaders/overlays)
+	DRAW_SHADOWS_CUTOFF = 0 # Vanilla: 400
+	FLAT_MAP_ZOOM_STEP = 5 # Vanilla: 10 (early Paper Map switch for Vega 8)
+	FLAT_MAP_FADE_SPEED = 10.0 # Vanilla: 5.0 (faster transition, less dual-pass lerp)
+	FRONT_ENTITIES_CUTOFF = 120 # Vanilla: 300 (keeps fronts visible close up)
+	BATTLE_ENTITIES_CUTOFF = 120 # Vanilla: 300 (keeps battles visible close up)
+	HARVEST_CONDITION_ENTITIES_CUTOFF = 0 # Vanilla: 600
+	DYNAMIC_TERRAIN_LAZY_UPDATE_PROVINCES_PER_FRAME = 4 # Vanilla: 16
+	DYNAMIC_TERRAIN_LAZY_UPDATE_MAX_TIME_PER_FRAME = 0.0005 # Vanilla: 0.0012
+	REVOLUTION_MAP_OBJECT_UPDATE_PROVINCES_PER_FRAME = 4 # Vanilla: 16
+	REVOLUTION_MAP_OBJECT_UPDATE_MAX_TIME_PER_FRAME = 0.0005 # Vanilla: 0.002
+	MAP_MARKER_FULL_UPDATE_FREQUENCY = 2.0 # Vanilla: 1.0
+	COA_FLAGS_FRAMES_BETWEEN_UPDATES = 60 # Vanilla: 30
+	ALERTS_FRAMES_BETWEEN_UPDATES = 15 # Vanilla: 5
+}
+
+NCities = {
+	CITY_VFX_MAX_ENTITIES = 0 # Vanilla: 128
+	CITY_VFX_ZOOM_CUTOFF = 0 # Vanilla: 250
+	CITY_PARTICLES_ZOOM_CUTOFF = 0 # Vanilla: 200
+	CITY_BUILDINGS_CUTOFF_DISTANCES = { 120 200 320 } # Vanilla: { 300 400 600 }
+	CITY_BUILDINGS_CUTOFF_FACTORS = { 0.3 0.8 0.98 } # Vanilla: { 0 0.7 0.95 }
+	RESIDENTIAL_CHANGE_DELAY = 15.0 # Vanilla: 5.0
+}
+
+NRoutes = {
+	LAND_ENTITIES_CUTOFF = 0 # Vanilla: 300
+	NAVAL_ENTITIES_CUTOFF = 0 # Vanilla: 650
+	AIR_ENTITIES_CUTOFF = 0 # Vanilla: 450
+	LAND_ENTITIES_UPDATE_DISTANCE_RATIO = 0.002 # Vanilla: 0.0005
+	NAVAL_ENTITIES_UPDATE_DISTANCE_RATIO = 0.001 # Vanilla: 0.00025
+}
+
+NNavy = {
+	FLEET_DIORAMA_CUTOFF = 150 # Vanilla: 600
+	ROUTE_SHIPS_MAX = 2 # Vanilla: 10
+}
+
+NProvinceHighlight = {
+	TEXTURE_WIDTH = 1024 # Vanilla: 2048
+	TEXTURE_HEIGHT = 512 # Vanilla: 1024
+	SAMPLE_COUNT = 8 # Vanilla: 16
+}
+
+NFogOfWar = {
+	TEXTURE_WIDTH = 512 # Vanilla: 1024
+	TEXTURE_HEIGHT = 256 # Vanilla: 512
+	SAMPLE_COUNT = 4 # Vanilla: 8
+	FADE_OUT_ZOOM_STEP = 5 # Vanilla: 10 (aligned with FLAT_MAP_ZOOM_STEP)
+}
+
+NGuiFlag = {
+	ANIMATION_SPEED = 0.0 # Vanilla: 0.9
+	WAVE_SCALE = 0.0 # Vanilla: 0.95
+	SMALL_WAVE_SCALE = 0.0 # Vanilla: 7.0
+}
+
+NGUI = {
+	NUMBER_OF_POP_PORTRAITS_STATE = 1 # Vanilla: 3
+	NUMBER_OF_POP_PORTRAITS_BUILDING = 1 # Vanilla: 3
+}

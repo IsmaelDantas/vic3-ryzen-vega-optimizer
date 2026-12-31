@@ -1,0 +1,10 @@
+﻿NGame = {
+	MAX_NUMBER_OF_AUTOSAVES = 2 # Vanilla: 5 (reduces HDD 5400 RPM autosave footprint)
+	DEAD_OBJ_UNDESTROYED_DAYS = 16 # Vanilla: 22 (kept > MESSAGE_FEED_NUMBER_OF_DAYS_SHOWN)
+}
+
+NGUI = {
+	MESSAGE_FEED_MAX_SHOWN = 5 # Vanilla: 10
+	MESSAGE_FEED_NUMBER_OF_DAYS_SHOWN = 10 # Vanilla: 14
+	TOAST_MESSAGE_TIME_SHOWN = 6.0 # Vanilla: 11.0
+}

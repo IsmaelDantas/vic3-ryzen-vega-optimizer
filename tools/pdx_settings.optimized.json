@@ -1,0 +1,92 @@
+{
+  "Account": {
+    "telemetry_consent": {
+      "version": 0,
+      "enabled": false
+    }
+  },
+  "Graphics": {
+    "display_mode": "fullscreen",
+    "display_index": "0",
+    "vsync": false,
+    "quality": {
+      "version": 0,
+      "value": "low"
+    },
+    "shader_quality": {
+      "version": 0,
+      "value": "low"
+    },
+    "texture_quality": {
+      "version": 1,
+      "value": "low"
+    },
+    "texture_streaming": {
+      "version": 1,
+      "enabled": false
+    },
+    "shadowmap_resolution": {
+      "version": 2,
+      "value": "disabled"
+    },
+    "anti_aliasing": {
+      "version": 0,
+      "value": "DISABLED"
+    },
+    "anisotropic_filtering": {
+      "version": 0,
+      "value": "DISABLED"
+    },
+    "refraction_quality": {
+      "version": 1,
+      "value": "disabled"
+    },
+    "mapobject_quality": {
+      "version": 0,
+      "value": "low"
+    },
+    "buildings_cutoff": {
+      "version": 0,
+      "enabled": true
+    },
+    "mesh_lod_bias": {
+      "version": 1,
+      "value": "low"
+    },
+    "mesh_lod_fade": {
+      "version": 0,
+      "enabled": false
+    },
+    "ssao": {
+      "version": 0,
+      "enabled": false
+    },
+    "portraits_ssao": {
+      "version": 0,
+      "enabled": false
+    },
+    "animated_portraits": {
+      "version": 0,
+      "enabled": false
+    },
+    "portrait_multi_sampling": {
+      "version": 0,
+      "value": "x2"
+    },
+    "portrait_render_scale": {
+      "version": 0,
+      "value": "none"
+    },
+    "depthoffield": {
+      "version": 0,
+      "enabled": false
+    },
+    "bloom_quality": {
+      "version": 0,
+      "value": "low"
+    }
+  },
+  "System": {
+    "language": "l_braz_por"
+  }
+}

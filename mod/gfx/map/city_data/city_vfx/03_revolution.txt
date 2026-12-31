@@ -1,0 +1,5 @@
+﻿revolution = {
+	visible = { always = no }
+
+	entity = "revolution"
+}

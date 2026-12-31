@@ -1,0 +1,17 @@
+﻿unrest_stage_4 = {
+	visible = { always = no }
+	
+	entity = "turmoil_stage_4"
+}
+
+unrest_stage_3 = {
+	visible = { always = no }
+	
+	entity = "turmoil_stage_3"
+}
+
+unrest_stage_2 = {
+	visible = { always = no }
+	
+	entity = "turmoil_stage_2"
+}

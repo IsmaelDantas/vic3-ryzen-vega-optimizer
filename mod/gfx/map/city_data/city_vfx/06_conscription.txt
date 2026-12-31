@@ -1,0 +1,5 @@
+﻿conscription = {
+	visible = { always = no }
+	
+	entity = "vfx_conscription_entity"
+}
