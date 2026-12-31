@@ -1,7 +1,7 @@
 {
   "name": "Ryzen & Vega Performance Optimizer",
   "id": "vic3_ryzen_vega_optimizer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "supported_game_version": "1.15.*",
   "short_description": "Low-L3-cache, low-RAM/UMA iGPU, and HDD I/O performance optimizer for Victoria 3 1.15.x with cultural preservation.",
   "tags": [

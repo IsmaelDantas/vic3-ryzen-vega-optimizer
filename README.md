@@ -13,7 +13,7 @@ Mod de performance sob medida para **Victoria 3 (`1.15.3 Ivan-Chai`)**, projetad
 ### 1. Zero-I/O & Multitarefa (`common/defines/99_ryzen_vega_io.txt` + `tools/`)
 - `MAX_NUMBER_OF_AUTOSAVES = 2` (vanilla `5`), `DEAD_OBJ_UNDESTROYED_DAYS = 16` (vanilla `22`).
 - Feed de mensagens reduzido (`MESSAGE_FEED_MAX_SHOWN = 5`, `TOAST_MESSAGE_TIME_SHOWN = 6.0`).
-- `tools/pdx_settings.optimized.json`: `texture_streaming: false` (evita *stuttering* de leitura aleatória em HDD 5400 RPM) + `texture_quality: "low"`, `shader_quality: "low"`, `shadowmap_resolution: "disabled"`, `anti_aliasing: "DISABLED"`, `ssao: false`, `animated_portraits: false`, `telemetry_consent: false`.
+- `tools/pdx_settings.optimized.json`: `texture_streaming: true` (com `FLAT_MAP_ZOOM_STEP = 5`, evita travar ~3,3 GiB de GTT na RAM unificada da Vega 8 e impede o `zram0` de bater 99%) + `texture_quality: "low"`, `shader_quality: "low"`, `shadowmap_resolution: "disabled"`, `anti_aliasing: "DISABLED"`, `ssao: false`, `animated_portraits: false`, `telemetry_consent: false`.
 - `tools/run_vic3_optimized.sh`: `AMD_VULKAN_ICD=RADV`, `RADV_PERFTEST=gpl`, cache de shaders persistente de `2G`, `ionice -c 2 -n 4` e `nice -n 5`. Suporta `--direct` para pular o Paradox Launcher e economizar ~300–500 MiB de RAM.
 
 ### 2. GPU / VRAM / GUI (Alívio para Vega 8 e RAM Unificada)
@@ -48,6 +48,12 @@ python3 tools/validate_mod.py
 
 # Ou executar direto (economiza ~300-500 MiB RAM)
 ./tools/run_vic3_optimized.sh --direct
+```
+
+### Opções de Inicialização da Steam (Recomendado)
+Para clicar em **Jogar** direto pela Steam com `RADV_PERFTEST=gpl` e `ionice`:
+```bash
+AMD_VULKAN_ICD=RADV RADV_PERFTEST=gpl MESA_SHADER_CACHE_MAX_SIZE=2G vblank_mode=0 ionice -c 2 -n 4 nice -n 5 %command%
 ```
 
 No jogo, vá em **Configurações** e defina manualmente:

@@ -23,7 +23,7 @@
     },
     "texture_streaming": {
       "version": 1,
-      "enabled": false
+      "enabled": true
     },
     "shadowmap_resolution": {
       "version": 2,

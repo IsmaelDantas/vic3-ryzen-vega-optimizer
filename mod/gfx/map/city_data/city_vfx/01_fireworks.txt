@@ -1,5 +1,8 @@
 ﻿fireworks = {
-	visible = { always = no }
+	visible = {
+		always = no
+		has_variable = fireworks_variable
+	}
 
 	entity = "fireworks"
 }
